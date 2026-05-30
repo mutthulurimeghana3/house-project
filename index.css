@@ -1,0 +1,200 @@
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    padding-top: 8px;
+}
+.site-header{
+    top: 0;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 0px;
+    margin: 0px;
+    /* position: fixed; */
+}
+.bi-house-door{
+    color: white;
+    font-weight: bold;
+}
+.nav-card{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-image:linear-gradient(to right,rgb(94, 189, 218),white);
+    padding: 10px;
+    margin-top: -10px;
+}
+.heading-tag2{
+    color: aliceblue;
+}
+.nav-btn{
+    background-color: rgb(31, 31, 181);
+    color: white;
+    border-width: 0px;
+    border: 1px solid #ffffff;
+    height: 23px;
+    border-radius: 5px;
+}
+.nav-links{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: 2px 0 0;
+    list-style-type: none;
+    justify-content: center;
+    padding: 0;
+    color: rgb(108, 105, 105);
+    gap: 25px;
+}
+.nav-links li a {
+    padding: 8px 12px;
+    color: #160a0a;
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    .nav-links {
+        width: auto;
+        margin-left: auto;
+        margin-top: 0;
+        justify-content: flex-end;
+        color: black;
+    }
+}
+.nav-btn{
+    width: 7%;
+}
+.banner{
+    top: 0px;
+    padding: auto;
+    background-image: url("https://images.unsplash.com/photo-1706808849780-7a04fbac83ef?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8bHV4dXJ5JTIwaG91c2V8ZW58MHx8MHx8fDA%3D");
+    background-size: cover;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    margin-top: -22px;
+}
+.heading-tag1{
+    color: rgb(243, 236, 236);
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+}
+.paragraph{
+    margin-right: 670px;
+    color: white;
+    font-size: 14px;
+    padding: 15px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.section-btn{
+    background-color: goldenrod;
+    color: white;
+    border: 0px solid goldenrod;
+    border-radius: 5px;
+    height: 30px;
+    margin-left: 25px;
+    cursor: pointer;
+}
+.banner1{
+    text-align: center;
+    color: dimgray;
+}
+.banner12{
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+.features-card{
+    width: 100%;
+    min-width: 320px;
+    display: flex;
+    gap: 25px;
+    text-align: center;
+    border-radius: 16px;
+    padding: 24px;
+}
+.features-card{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+}
+span{
+    color: red;
+}
+.img{
+    border-radius: 10px;
+    margin: 5px;
+}
+.feature-card:hover{
+    background-color: rgb(216, 205, 224);
+    border-radius: 10px;
+    transform: scale(1.1);
+}
+.button{
+    background-color: transparent;
+    border: 1px solid lightslategray;
+    border-radius: 10px;
+    cursor: pointer;
+    height: 30px;
+    width: 90px;
+}
+.button:hover{
+    background-color: goldenrod;
+    color: white;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+.login-page{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(9, 10, 10, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+.login-card{
+    width: 350px;
+    background-color: lightgrey;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid brown;
+}
+.login-card h1{
+    color: rgb(20, 19, 16);
+    margin-bottom: 20px;
+}
+.login-input{
+    width: 100%;
+    height: 40px;
+    margin-top: 15px;
+    padding-left: 10px;
+    border-radius: 5px;
+    border: none;
+
+}
+.login-btn{
+    width: 100%;
+    height: 40px;
+    margin-top: 20px;
+    background-color: darkgrey;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+#error{
+    color: red;
+    margin-top: 10px;
+}
